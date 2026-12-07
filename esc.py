@@ -1,0 +1,6 @@
+print("Hello \'Python'")
+print("Hello \"Python\"")
+print("Hello \nPython")
+print("\t hello python")
+print("hello \bpython")
+print("he\bllo \bpython")
